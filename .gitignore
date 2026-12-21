@@ -1,0 +1,22 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local secrets and any password-list files you add yourself
+.env
+.env.*
+*.log
+*.txt
+!requirements.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
