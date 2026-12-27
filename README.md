@@ -10,6 +10,15 @@ cracking, using entropy math and pattern detection instead of simple
 "has a number and a symbol" rules. It estimates realistic offline crack
 times against common hash types, based on public hashcat benchmark figures.
 
+## Screenshots
+
+| | |
+| --- | --- |
+| ![Screenshot 1](screenshots/Screenshot%202026-12-21%20233113.png) | ![Screenshot 2](screenshots/Screenshot%202026-12-21%20233307.png) |
+| ![Screenshot 3](screenshots/Screenshot%202026-12-21%20233347.png) | ![Screenshot 4](screenshots/Screenshot%202026-12-21%20233432.png) |
+| ![Screenshot 5](screenshots/Screenshot%202026-12-21%20233440.png) | ![Screenshot 6](screenshots/Screenshot%202026-12-21%20233529.png) |
+| ![Screenshot 7](screenshots/Screenshot%202026-12-21%20233603.png) | ![Screenshot 8](screenshots/Screenshot%202026-12-21%20233611.png) |
+
 ## Features
 
 - **Entropy calculation** based on character pool size and length
@@ -74,7 +83,7 @@ PasswordAuditor/
 Input: `password` → VERY WEAK, 0/100 (on common leaked-password lists,
 short, single character type). Estimated MD5 crack time: a few seconds.
 
-Input: `Xk9#mQ2$vL7!pR4&` → VERY STRONG, 100/100, no weaknesses detected.
+Input: `Xk9#mQ2\$vL7!pR4&` → VERY STRONG, 100/100, no weaknesses detected.
 Estimated crack time: longer than recorded history at tested hash rates.
 
 ## Limitations and responsible use
@@ -108,3 +117,4 @@ Developed as a student cybersecurity portfolio project.
 ## License
 
 Released under the [MIT License](LICENSE) — free to use, modify and share, with attribution.
+````[cite: 12]
